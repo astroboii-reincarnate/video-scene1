@@ -1,0 +1,85 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - button "Chat" [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+    - button "Teams" [ref=e9] [cursor=pointer]:
+      - img [ref=e10]
+    - button "Calendar" [ref=e15] [cursor=pointer]:
+      - img [ref=e16]
+    - button "Files" [ref=e18] [cursor=pointer]:
+      - img [ref=e19]
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - img "SH" [ref=e26]
+      - generic [ref=e28]:
+        - generic [ref=e29]: Shem (Hd CyTEC)
+        - generic [ref=e30]: Available
+    - generic [ref=e32]:
+      - img [ref=e34]
+      - textbox "Search" [ref=e37]
+    - generic [ref=e38]:
+      - button "Teams" [ref=e39] [cursor=pointer]
+      - button "Chat" [ref=e40] [cursor=pointer]
+    - button "New chat" [ref=e42] [cursor=pointer]:
+      - img [ref=e44]
+      - generic [ref=e46]: New chat
+    - generic [ref=e47]:
+      - generic [ref=e48] [cursor=pointer]:
+        - img "DC" [ref=e51]
+        - generic [ref=e52]:
+          - generic [ref=e53]: Defence Cyber Command Core
+          - generic [ref=e54]: 6 members
+      - generic [ref=e55] [cursor=pointer]:
+        - img "CS" [ref=e58]
+        - generic [ref=e59]:
+          - generic [ref=e60]: CyTEC Staff
+          - generic [ref=e61]: 37 members
+      - generic [ref=e62] [cursor=pointer]:
+        - img "CA" [ref=e65]
+        - generic [ref=e66]:
+          - generic [ref=e67]: CyTEC AI Chat
+          - generic [ref=e68]: 15 members
+      - generic [ref=e69] [cursor=pointer]:
+        - generic [ref=e72]: BH
+        - generic [ref=e73]:
+          - generic [ref=e74]: CyTEC Branch Heads
+          - generic [ref=e75]: 5 members
+  - generic [ref=e76]:
+    - generic [ref=e83]:
+      - img "DC" [ref=e86]
+      - generic [ref=e87]:
+        - generic [ref=e88]: Defence Cyber Command Core
+        - generic [ref=e89]: 6 members
+      - button [ref=e90] [cursor=pointer]:
+        - img [ref=e91]
+    - generic [ref=e96]:
+      - img "CC" [ref=e99]
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - generic [ref=e102]: Clarence Cai (Defence Cyber Chief)
+          - generic [ref=e103]: 9:00 AM
+        - generic [ref=e104]:
+          - generic [ref=e106]:
+            - text: "Hi all. AI is now the new reality of the expertise, landscape and architecture for all our service men and women in Defence Cyber Command. The advent of rapid, self-directed threats driven by agentic AI has drastically lowered the barrier to entry for malicious actors. Today, our adversaries can operate with a scale, velocity, and sophistication that outpaces conventional defense mechanisms. To maintain our decisive operational edge, we cannot merely react to these advancements: we must continuously adapt, anticipate, and out-innovate the threats directed at us. As a part of this change, we will have to rename and reposition CyTEC from the Cyber Defence Test and Evaluation Centre to the"
+            - strong [ref=e107]: Cyber Defence Test and Experimentation Centre
+            - text: Under this new mandate, CyTEC will serve as a hub for the development of agentic AI workflows to transform security operations and leverage the best of what technology has to offer and apply it to more of the traditional cyber operations that we go through in order to continue securing critical infrastructure
+          - generic [ref=e108]:
+            - button "React" [ref=e109] [cursor=pointer]:
+              - img [ref=e110]
+            - button "Reply" [ref=e113] [cursor=pointer]:
+              - img [ref=e114]
+            - button "Forward" [ref=e117] [cursor=pointer]:
+              - img [ref=e118]
+            - button "Copy link" [ref=e120] [cursor=pointer]:
+              - img [ref=e121]
+            - button "Save this message" [ref=e124] [cursor=pointer]:
+              - img [ref=e125]
+            - button "Pin for everyone" [ref=e127] [cursor=pointer]:
+              - img [ref=e128]
+            - button "More actions" [ref=e130] [cursor=pointer]:
+              - img [ref=e131]
+    - generic [ref=e136]:
+      - textbox "Type a new message" [ref=e137]
+      - button "Send" [disabled] [ref=e138]:
+        - text: Send
+        - img [ref=e139]

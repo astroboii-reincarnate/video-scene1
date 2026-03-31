@@ -1,0 +1,50 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - button "Chat" [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+    - button "Teams" [ref=e9] [cursor=pointer]:
+      - img [ref=e10]
+    - button "Calendar" [ref=e15] [cursor=pointer]:
+      - img [ref=e16]
+    - button "Files" [ref=e18] [cursor=pointer]:
+      - img [ref=e19]
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - img "SH" [ref=e26]
+      - generic [ref=e28]:
+        - generic [ref=e29]: Shem (Hd CyTEC)
+        - generic [ref=e30]: Available
+    - generic [ref=e32]:
+      - img [ref=e34]
+      - textbox "Search" [ref=e37]
+    - generic [ref=e38]:
+      - button "Teams" [ref=e39] [cursor=pointer]
+      - button "Chat" [ref=e40] [cursor=pointer]
+    - button "New chat" [ref=e42] [cursor=pointer]:
+      - img [ref=e44]
+      - generic [ref=e46]: New chat
+    - generic [ref=e47]:
+      - generic [ref=e48] [cursor=pointer]:
+        - img "DC" [ref=e51]
+        - generic [ref=e52]:
+          - generic [ref=e53]: Defence Cyber Command Core
+          - generic [ref=e54]: 6 members
+      - generic [ref=e55] [cursor=pointer]:
+        - img "CS" [ref=e58]
+        - generic [ref=e59]:
+          - generic [ref=e60]: CyTEC Staff
+          - generic [ref=e61]: 37 members
+      - generic [ref=e62] [cursor=pointer]:
+        - img "CA" [ref=e65]
+        - generic [ref=e66]:
+          - generic [ref=e67]: CyTEC AI Chat
+          - generic [ref=e68]: 15 members
+      - generic [ref=e69] [cursor=pointer]:
+        - generic [ref=e72]: BH
+        - generic [ref=e73]:
+          - generic [ref=e74]: CyTEC Branch Heads
+          - generic [ref=e75]: 5 members
+  - generic [ref=e77]:
+    - img [ref=e79]
+    - generic [ref=e81]: Select a chat to start messaging
+    - generic [ref=e82]: Choose from your existing conversations or start a new one
